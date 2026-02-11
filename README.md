@@ -80,7 +80,7 @@ After cleaning, SQL was used to explore and summarize the data from a business p
 ### Top Companies by Layoffs
 The table below shows the companies with the highest layoffs in the dataset:
 
-![Top Companies by Layoffs](images/top_layoffs.png)
+![Top Companies by Layoffs](Images/top_layoffs.png)
 
 ## Key Insights
 Through exploratory analysis of the company layoffs dataset, several notable trends were uncovered across industries, company stages, and geographies.  
